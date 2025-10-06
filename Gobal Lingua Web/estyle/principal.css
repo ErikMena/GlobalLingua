@@ -1,0 +1,100 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #333;
+}
+
+header{
+    max-width: 100%;
+    min-height: 400px;
+    background-image: url('../img/idiomas.jpg');
+    background-position: 50% 25%;   
+    padding: 20px 0;
+    display: column;
+    align-items: center;
+}
+#menu {
+    display: flex;
+    align-items: center;
+}
+#bienvenida{
+    text-align: center;
+    margin-top: 100px;
+    color: #c4c4c4;
+}
+
+header img{
+    display: flex;
+    max-width: 28px;
+    max-height: fit-content;
+    margin-left: 30px;
+}
+nav{
+    margin-left: 970px;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    gap: 15px;
+    margin-right: 35px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+#bienvenida p {
+    margin: 0;
+    font-size: 1.1em;
+}
+
+main {
+    background-color: white;
+    padding: 20px;
+    display: flex;
+}
+#textBox h2{
+    font-size: 2.5em;
+    color: #662616;
+    text-transform: uppercase;
+}
+#textBox{
+    max-width: 800px;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 5px;
+}
+#imgBox img{
+    max-width: 322px;
+    border-radius: 5px;
+    margin-left: 150px;
+}
+footer {
+    background-color: #662616;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+button{
+    background-color: #662616;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-top: 50px;
+ }

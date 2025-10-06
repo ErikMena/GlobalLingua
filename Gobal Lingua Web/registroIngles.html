@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="estyle/principal.css">
+    <link rel="stylesheet" href="estyle/rIngles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <section id="menu">
+        <a id="fondo" href="index.html">
+                <img src="img/MeikLogoW.png" alt="GL">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="sucursales.html">Sucursales</a></li>
+            </ul>
+        </nav>
+        </section>
+    </header>
+    <main>
+        <section id="registro">
+            <h2>Inicia tu curso de Inglés</h2>
+            <br>
+            <form action="#" method="post">
+                <br>
+                <br><br>
+                <section id="nom-apes">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+                <br>
+                <label for="nombre">Apellido paterno:</label>
+                <input type="text" id="paterno" name="apellido" required>
+                </section>
+                <br>
+                <label for="nombre">Apellido Materno:</label>
+                <input type="text" id="materno" name="apellido" required>
+                <br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br>
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" required>
+                <br>
+                <label for="curso">Nivel:</label>
+                <select id="curso" name="curso" required>
+                    <option value="">Seleccionar</option>
+                    <option value="basico">Básico</option>
+                    <option value="intermedio">Intermedio</option>
+                    <option value="avanzado">Avanzado</option>
+                </select>
+
+                <button type="submit">Registrar</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
